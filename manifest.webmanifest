@@ -1,0 +1,10 @@
+{
+  "name": "Rohit JARVIS AI",
+  "short_name": "JARVIS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050b16",
+  "theme_color": "#071426",
+  "description": "Rohit's futuristic Hindi voice assistant",
+  "icons": []
+}
